@@ -2,37 +2,47 @@
 
 # Gowtham Sai G
 
-**Software Engineer** · I build at the edge of AI and real-world systems
+**AI & Systems Engineer** · I build at the edge of AI and real-world systems
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-gowthamsai.in-94A6FF?style=flat-square&labelColor=0b0e16)](https://gowthamsai.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gowtham-sai-yadav)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/gowthamsaiyadav)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gowthamyadav022@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gowthamyadav023@gmail.com)
 
 </div>
 
 ---
 
-I work in the gap between AI research and production — reinforcement-learning environments, agent infrastructure, and the systems plumbing that makes them trustworthy.
+I work in the gap between AI research and production: reinforcement-learning environments, agent infrastructure, and the systems plumbing that makes them trustworthy.
 
-- 🔭  Recently built RL environments & agent infra at **Scaler AI Labs**, used by frontier labs (OpenAI, Meta, xAI)
-- ⚙️  For fun I write systems software — a storage engine in Go, open-source dev tools, and application security
-- 🎓  CS undergrad at **Scaler School of Technology** & **BITS Pilani**
+- 🔭  Built RL environments and LLM infrastructure at **Scaler AI Labs**, delivered to frontier-lab clients (OpenAI, xAI, Meta)
+- 🔧  **3 merged PRs in [HuggingFace TRL](https://github.com/huggingface/trl/pulls?q=is%3Apr+author%3Agowtham-sai-yadav)**, including a silent training-corruption bug in GRPO that I found, reported, and fixed
+- ⚙️  For fun I write systems software: a storage engine in Go, developer tools, and application security
+- 🎓  CS undergrad at **BITS Pilani**, studying at Scaler School of Technology
 - 🌐  More about me at **[gowthamsai.in](https://gowthamsai.in)**
+
+## Open Source
+
+| Contribution | What it was |
+| :-- | :-- |
+| **[trl#6534](https://github.com/huggingface/trl/pull/6534)** `merged` | GRPO silently accepted a reward function returning the wrong number of rewards, broadcasting one value across every completion and poisoning training. Filed [issue #6533](https://github.com/huggingface/trl/issues/6533) with a repro, shipped the guard plus a regression test, replicated it in RLOO on review. |
+| **[trl#6503](https://github.com/huggingface/trl/pull/6503)** `merged` | Defaulted GRPO to the importance-sampling-corrected KL gradient. A maintainer pushed back, so I reproduced their script, found my own "no-op" claim was wrong, and said so. |
+| **[trl#6477](https://github.com/huggingface/trl/pull/6477)** `merged` | Completed the `GRPOConfig.loss_type` docs across all 8 loss types. |
+| **[lm-evaluation-harness#3950](https://github.com/EleutherAI/lm-evaluation-harness/pull/3950)** `open` | The 67-subject TMMLU+ benchmark stopped loading on `datasets>=4`. Repointed it at a parquet-native mirror, proving parity by diffing git blob hashes across 267 files. |
 
 ## Featured Projects
 
 | Project | What it is |
 | :-- | :-- |
-| **[Viveka](https://github.com/gowtham-sai-yadav/viveka-env)** | An RL environment that teaches AI agents to pause and ask before an irreversible action. Top 9 of 70,000+ at the Meta × Scaler OpenEnv hackathon. `Python · PyTorch · GRPO/TRL` |
-| **[gravel](https://github.com/gowtham-sai-yadav/gravel)** | An embeddable LSM-tree key-value storage engine in Go — write-ahead log, SSTables, bloom filters, and multi-level compaction. `Go` |
-| **[claude-teleport](https://github.com/gowtham-sai-yadav/claude-teleport)** | A single-binary CLI that migrates your entire Claude Code state across Linux, macOS, and Windows. `Go` |
+| **[entangle](https://github.com/gowtham-sai-yadav/entangle)** | Hand a live coding-agent session to another machine, or another person, with every file path rewritten so it resumes. Three-word code, end-to-end encrypted, no server in the middle. Claude Code, Codex, opencode. `Go` |
+| **[Viveka](https://github.com/gowtham-sai-yadav/viveka-env)** | An RL environment that teaches agents to pause and confirm before an irreversible action, graded by a 6-component deterministic reward with no LLM-as-judge. Top 9 of 70,000+ at the Meta × Scaler OpenEnv hackathon. `Python · GRPO/TRL` |
+| **[gravel](https://github.com/gowtham-sai-yadav/gravel)** | An embeddable LSM-tree key-value storage engine written from scratch: skip-list memtable, WAL with crash recovery, SSTables, bloom filters, leveled compaction. ~295K writes/sec. `Go` |
+| **[oncall-env](https://github.com/gowtham-sai-yadav/oncall-env)** | "SWE-bench for incident response": 48 scenarios over 11 real root-cause types, under partial observability so the agent has to investigate. `Python` |
 
 ## Experience
 
-- **Scaler AI Labs** — Software Engineer (2026): shipped 5 production RL environments used by frontier labs, a distributed MCP server at sub-200ms p99 (adopted by OpenAI & xAI teams), and an analytics platform serving 20K users.
-- **Wealthy** — SDE-1 (2025): led an internal CRM behind ₹4,000+ Cr AUM; cut API p95 latency 32% and lifted core-flow conversion 37%.
-- **Wealthy** — SDE Intern (2024–25): built the CRM from an empty repository (React, Next.js, REST).
+- **Scaler AI Labs**, AI Engineer (Jan–May 2026): delivered 5 LLM agent environments to frontier-lab clients (Asana MCP at a perfect 1.0 across 52 tasks, HelloSign at 92.94% client QA), a distributed MCP server at sub-200ms p99, and Pulse, an LLM extraction pipeline live for a 20,000-user org.
+- **Wealthy**, SDE-1, promoted from intern (Aug 2024–Aug 2025): owned the internal CRM used by 7,700+ partners behind ₹4,000+ Cr AUM; cut API latency 32% and lifted conversion 37%.
 
 ## Tech
 
