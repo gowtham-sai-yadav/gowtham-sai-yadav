@@ -42,7 +42,7 @@ I like the gap between a research idea and something people will actually pay fo
 
 ## Experience
 
-- **LH2 AI Labs**, AI Research Engineer (Aug 2026–now, full-time): end-to-end pipelines for Terminal-Bench, SWE-bench Pro, DeepSWE, and SWE-sweep tasks, the data frontier AI labs buy to train coding agents. 250+ Terminal-Bench tasks, tasks hardened against models that cheat, 42 merged PRs in my first three months.
+- **LH2 AI Labs**, AI Research Engineer (Aug 2026–now, full-time): end-to-end pipelines for Terminal-Bench, SWE-bench Pro, DeepSWE, and SWE-sweep tasks, the data frontier AI labs buy to train coding agents. 250+ Terminal-Bench tasks, tasks hardened against models that cheat, 50+ merged PRs in my first three months. Client-facing: I work out requirements with the clients' engineering teams and hand the work over.
 - **Scaler AI Labs**, AI Engineer intern (Jan–May 2026): delivered 5 LLM agent environments to frontier-lab clients (Asana MCP at a perfect 1.0 across 52 tasks, HelloSign at 92.94% client QA), a distributed MCP server at sub-200ms p99, and Pulse, an LLM extraction pipeline live for a 20,000-user org.
 - **Wealthy**, SDE-1, promoted from intern (Aug 2024–Aug 2025): owned the internal CRM used by 7,700+ partners behind ₹4,000+ Cr AUM; cut API latency 32% and lifted conversion 37%, which for a distribution business is revenue.
 
